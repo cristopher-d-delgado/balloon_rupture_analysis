@@ -225,6 +225,7 @@ __marimo__/
 # Environment files
 .env
 .env.*
+*.env
 
 # Data folder
 data/
